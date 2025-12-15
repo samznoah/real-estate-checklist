@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Transaction Paperwork & Disclosure Checklist</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+            vertical-align: top;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tr:hover {
+            background-color: #e8f4fc;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .disclaimer {
+            font-size: 0.9em;
+            color: #e74c3c;
+            text-align: center;
+            margin: 40px 0;
+            padding: 15px;
+            background-color: #fef9e7;
+            border: 1px solid #f1c40f;
+            border-radius: 8px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 0;
+        }
+        .gallery img {
+            max-width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.8em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <h1>U.S. Real Estate Transaction Paperwork & Disclosure Checklist</h1>
+    <p style="text-align:center; font-style:italic;">A general reference organized by transaction phase (requirements vary by state and property type)</p>
+
+    <div class="gallery">
+        <img src="https://i.etsystatic.com/27264650/r/il/2b76a4/7213835484/il_fullxfull.7213835484_r5eo.jpg" alt="Professional Transaction Coordinator Checklist Template">
+        <img src="https://assets.theclose.com/uploads/2024/04/pasted-image-0-84.png" alt="Ultimate Real Estate Buyer Agent Checklist Table">
+        <img src="https://i.etsystatic.com/25264195/r/il/ef8b2c/3305368998/il_fullxfull.3305368998_aimw.jpg" alt="Buyer Closing Checklist Design">
+        <img src="https://doublebrush.com/cdn/shop/products/SPF021_First_MU_DB_3000x.jpg?v=1633775509" alt="Elegant Real Estate Buyer Checklist">
+        <img src="https://i.etsystatic.com/24371988/r/il/0187c5/3465396914/il_fullxfull.3465396914_oooy.jpg" alt="Comprehensive Transaction Coordinator Checklist">
+        <img src="https://cdn.prod.website-files.com/64343b0ceb202d855c472c50/64e7636250f5c7e29bb0f9b1_Tracker_Mock.webp" alt="Commercial Real Estate Closing Tracker">
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Phase</th>
+                <th>Common Documents/Paperwork</th>
+                <th>Key Disclosures (Seller-Provided)</th>
+                <th>Notes/Who Provides</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Pre-Contract / Listing</strong></td>
+                <td>
+                    <ul>
+                        <li>Listing Agreement</li>
+                        <li>Agency Relationship Disclosure</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Preliminary Title Report (optional)</li>
+                        <li>Seller Property Questionnaire (SPQ, in some states)</li>
+                    </ul>
+                </td>
+                <td>Agent/Seller; Sets agent duties and compensation</td>
+            </tr>
+            <tr>
+                <td><strong>Contract Acceptance</strong></td>
+                <td>
+                    <ul>
+                        <li>Purchase/Sales Agreement</li>
+                        <li>Earnest Money Deposit Receipt</li>
+                        <li>Addendums/Contingencies</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Real Estate Transfer Disclosure Statement (TDS, e.g., CA)</li>
+                        <li>Seller's Property Disclosure (most states)</li>
+                    </ul>
+                </td>
+                <td>Buyer & Seller sign; Outlines price, terms, timelines</td>
+            </tr>
+            <tr>
+                <td><strong>Disclosures (Early, often within 5-10 days)</strong></td>
+                <td>
+                    <ul>
+                        <li>Lead-Based Paint Disclosure (federal, pre-1978 homes)</li>
+                        <li>Natural Hazard Disclosure (e.g., flood, earthquake zones)</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Known defects (structural, pests, environmental)</li>
+                        <li>HOA Documents (if applicable)</li>
+                        <li>Death on property (some states)</li>
+                    </ul>
+                </td>
+                <td>Seller mandatory; Buyer reviews for contingencies</td>
+            </tr>
+            <tr>
+                <td><strong>Due Diligence / Escrow</strong></td>
+                <td>
+                    <ul>
+                        <li>Home Inspection Report</li>
+                        <li>Appraisal Report</li>
+                        <li>Title Commitment/Preliminary Report</li>
+                        <li>Survey (if required)</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Supplemental Disclosures (e.g., repairs, insurance claims)</li>
+                        <li>Megan's Law (sex offender registry notice)</li>
+                    </ul>
+                </td>
+                <td>Buyer orders inspections; Title company provides report</td>
+            </tr>
+            <tr>
+                <td><strong>Financing</strong></td>
+                <td>
+                    <ul>
+                        <li>Loan Estimate</li>
+                        <li>Loan Application</li>
+                        <li>Proof of Homeowners Insurance</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Affiliated Business Arrangement Disclosure (if any)</li>
+                    </ul>
+                </td>
+                <td>Lender/Buyer; Insurance binder required</td>
+            </tr>
+            <tr>
+                <td><strong>Pre-Closing</strong></td>
+                <td>
+                    <ul>
+                        <li>Closing Disclosure (CD, 3 days before closing)</li>
+                        <li>ALTA Settlement Statement</li>
+                        <li>Wire Transfer Instructions</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Final Verifications (e.g., repairs completed)</li>
+                    </ul>
+                </td>
+                <td>Lender/Title company; Review for accuracy</td>
+            </tr>
+            <tr>
+                <td><strong>Closing</strong></td>
+                <td>
+                    <ul>
+                        <li>Deed (Warranty, Quitclaim, etc.)</li>
+                        <li>Bill of Sale (personal property)</li>
+                        <li>Promissory Note & Mortgage/Deed of Trust</li>
+                        <li>Proration Agreements (taxes/utilities)</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>FIRPTA Affidavit (non-foreign seller)</li>
+                        <li>Transfer Tax Declarations</li>
+                    </ul>
+                </td>
+                <td>All parties sign; Funds disbursed, title transfers</td>
+            </tr>
+            <tr>
+                <td><strong>Post-Closing</strong></td>
+                <td>
+                    <ul>
+                        <li>Recorded Deed</li>
+                        <li>Final Closing Statement</li>
+                        <li>Title Insurance Policy</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Utility Transfer Confirmations</li>
+                    </ul>
+                </td>
+                <td>Title company records; Buyer receives keys</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="disclaimer">
+        <strong>Important Disclaimer:</strong> This is a general U.S. checklist. Requirements vary significantly by state (e.g., extensive disclosures in California vs. minimal in some states), property type, and local laws. Federal rules like lead-based paint apply nationwide. Always consult a licensed real estate professional, attorney, or title company for your specific transaction. Exemptions may apply (e.g., foreclosures, new construction).
+    </div>
+
+    <footer>
+        Generated on December 14, 2025 | For reference only – not legal advice
+    </footer>
+</body>
+</html>
